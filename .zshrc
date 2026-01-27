@@ -1,3 +1,4 @@
+
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
 # confirmations, etc.) must go above this block; everything else may go below.
@@ -7,7 +8,6 @@ fi
 
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
-export PATH=/home/shaw/.config/scripts:$PATH
 
 
 # Path to your Oh My Zsh installation.
@@ -82,6 +82,7 @@ ZSH_THEME="robbyrussell"
 plugins=(
 	git
 	mise
+	vi-mode
 )
 
 source $ZSH/oh-my-zsh.sh
@@ -123,12 +124,6 @@ source ~/powerlevel10k/powerlevel10k.zsh-theme
 
 
 
-export ANDROID_HOME=$HOME/Android/Sdk
-export PATH=$PATH:$ANDROID_HOME/emulator
-export PATH=$PATH:$ANDROID_HOME/platform-tools
-export PATH=$PATH:$ANDROID_HOME/cmdline-tools
-
-
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
@@ -137,9 +132,6 @@ export SDKMAN_DIR="$HOME/.sdkman"
 eval "$(mise activate zsh)"
 
 # opencode
-export PATH=/home/shaw/.opencode/bin:$PATH
-alias config='/usr/bin/git --git-dir=/home/shaw/.cfg/ --work-tree=/home/shaw'
-export PATH="/home/shaw/.bun/bin:$PATH"
 
 # pnpm
 export PNPM_HOME="/home/shaw/.local/share/pnpm"
