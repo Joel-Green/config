@@ -139,3 +139,12 @@ eval "$(mise activate zsh)"
 # opencode
 export PATH=/home/shaw/.opencode/bin:$PATH
 alias config='/usr/bin/git --git-dir=/home/shaw/.cfg/ --work-tree=/home/shaw'
+export PATH="/home/shaw/.bun/bin:$PATH"
+
+# pnpm
+export PNPM_HOME="/home/shaw/.local/share/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME:"*) ;;
+  *) export PATH="$PNPM_HOME:$PATH" ;;
+esac
+# pnpm end
